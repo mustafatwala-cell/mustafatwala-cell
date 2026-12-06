@@ -12,7 +12,7 @@ A team-built, offline-first prototype for astronaut health monitoring.
 
 **My contribution:** I built the AI/ML engine in Python. It models each astronaut's baseline, validates telemetry quality, and combines statistical methods with Isolation Forest to detect anomalies. The engine also analyzes sleep, accounts for exercise, and provides explainable results for the dashboards and incident workflows.
 
-The engine's design is informed by NASA and Canadian Space Agency research. It is evaluated on synthetic telemetry, not real astronaut clinical data, and is not clinically validated.
+The engine's design is informed by published spaceflight physiology research (for example, core temperature and in-flight sleep studies). It is evaluated on synthetic telemetry, not real astronaut clinical data, and is not clinically validated.
 
 [Repository](https://github.com/Omar-Ayman0/ASTROHEALTH) | [Live app](https://astrohealth-kappa.vercel.app)
 
